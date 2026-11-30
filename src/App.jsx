@@ -3,6 +3,7 @@ import Navbar from './components/Navbar';
 import Sidebar from './components/Sidebar';
 import LessonViewer from './components/LessonViewer';
 import DropZone from './components/DropZone';
+import ProgressDrawer from './components/ProgressDrawer';
 
 const getLessons = (course) => course?.modules?.flatMap((module) => module.lessons) ?? [];
 
@@ -328,6 +329,7 @@ export default function App() {
               onFinishCourse={() => completeLesson(activeLessonId)}
             />
           </main>
+          <ProgressDrawer modules={course.modules} />
         </div>
       )}
     </div>

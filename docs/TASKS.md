@@ -122,3 +122,25 @@ When the `Tampilkan jawaban pembuat soal` clicked. It will show the answer and s
 
 Do only what I asked you for now. I want to see the result. Change any related files accordingly.
 <!-- End of task 10 -->
+
+# Task 11
+I want to build a score progress report window / page. I have 2 alternatives :
+- A floating right sidebar, the content is compact, informative
+- A dedicated page
+
+I want it to show :
+- their statuses
+- nice graphical interface which showing their progress
+
+This graphical interface are in stages, where the stages are :
+- Less than 50% answered - red theme
+- 50% - 75% answered - yellow theme
+- more than 75% answered - need your advice
+- 100% - green theme
+
+the steps are :
+1. give me the best recommendation
+2. after we agreed on an alternative, build a static html file to show me how it works, just use plain javascript for the interaction
+
+at this stage, don't update any code yet, I just want to have a discussion with you
+<!-- End of task 11 -->
