@@ -168,7 +168,7 @@ export default function LessonViewer({
         
         <h1 className="text-3xl font-extrabold text-slate-900">{lesson.title}</h1>
         {(isEssayChallenge || lesson.type === 'abcd_challenge') && lesson.context && (
-          <MarkdownContent className="my-5 max-h-[28vh] overflow-y-auto">
+          <MarkdownContent className={isEssayChallenge ? 'my-5 max-h-[28vh] overflow-y-auto' : 'my-5'}>
             {lesson.context}
           </MarkdownContent>
         )}
